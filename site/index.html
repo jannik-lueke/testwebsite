@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fernblick – Landschaftsfotografie</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <section id="start">
+        <img id="scene" src="images/0.jpg" alt="Nebel über grünen Berghängen" />
+        <header>
+          <a class="brand" href="#start"
+            ><svg width="44" height="36" viewBox="0 0 44 36" aria-hidden="true">
+              <path
+                d="M2 29 18 5l7 11m-14 13L27 6l15 23H20l8-11 3 5"
+                stroke="currentColor"
+                stroke-width="2.6"
+                fill="none"
+              /></svg
+            >Fernblick</a
+          >
+          <nav>
+            <a href="#start">Start</a><a href="#galerie">Galerie</a
+            ><a href="#info">Über Fernblick</a>
+          </nav>
+          <div class="actions">
+            <button id="theme" aria-label="Hellen Modus aktivieren"></button
+            ><button id="saved" aria-label="Favoriten anzeigen"></button
+            ><button id="menu" aria-label="Menü" aria-expanded="false">
+              ☰
+            </button>
+          </div>
+        </header>
+        <div class="intro">
+          <small>LANDSCHAFTSFOTOGRAFIE</small>
+          <h1 aria-live="polite"></h1>
+          <a class="cta" href="#galerie">Galerie entdecken <span>↓</span></a>
+        </div>
+        <div class="controls">
+          <button data-step="-1" aria-label="Vorheriges Bild">←</button
+          ><button data-step="1" aria-label="Nächstes Bild">→</button><b></b>
+          <div class="track"><div></div></div>
+          06
+        </div>
+        <button id="expand" aria-label="Bild vergrößern"></button>
+      </section>
+      <section id="galerie">
+        <div class="row">
+          <h2>Galerie</h2>
+          <div id="filters"></div>
+        </div>
+        <div id="grid"></div>
+      </section>
+      <section id="info">
+        <h2>Über Fernblick</h2>
+        <p>
+          Fernblick ist eine digitale Sammlung für Landschaftsfotografie. Sechs
+          Aufnahmen zeigen, wie Licht einen Ort verändert – vom ersten
+          Sonnenstrahl im Nebel bis zum klaren Sternenhimmel. Mit dem Herz
+          speicherst du deine Lieblingsbilder in diesem Browser.
+        </p>
+        <a href="#start">Zurück nach oben ↑</a> ·
+        <a href="https://unsplash.com/license">Bildlizenz bei Unsplash</a>
+      </section>
+    </main>
+    <dialog aria-label="Bildansicht">
+      <img alt="" />
+      <div>
+        <button data-step="-1" aria-label="Zurück">←</button><strong></strong
+        ><button data-step="1" aria-label="Weiter">→</button
+        ><button id="like" aria-label="Favorit"></button
+        ><button id="close" aria-label="Schließen">×</button>
+      </div>
+    </dialog>
+  </body>
+</html>

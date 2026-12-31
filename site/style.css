@@ -7,15 +7,11 @@ html {
 }
 body {
   margin: 0;
-  background: #101211;
-  color: #faf9f5;
+  background: #faf9f5;
+  color: #192822;
   font:
     16px Arial,
     sans-serif;
-}
-body.light {
-  background: #f6f5ef;
-  color: #161815;
 }
 a,
 button {
@@ -40,8 +36,7 @@ a:hover {
   position: relative;
   height: max(640px, 82svh);
   isolation: isolate;
-  background: #18221d;
-  color: white;
+  background: #faf9f5;
   padding: 0 var(--pad);
   display: flex;
   align-items: center;
@@ -59,8 +54,8 @@ a:hover {
   content: "";
   z-index: -1;
   background:
-    linear-gradient(90deg, #08131598, transparent 78%),
-    linear-gradient(#07121985, transparent 35%, transparent 55%, #080f10ad);
+    linear-gradient(90deg, #faf9f5ee, #faf9f576 47%, transparent 85%),
+    linear-gradient(#faf9f5f5, transparent 32%, transparent 70%, #faf9f5ed);
 }
 header,
 .brand,
@@ -79,7 +74,7 @@ header {
   width: 88%;
   height: 94px;
   justify-content: space-between;
-  border-bottom: 1px solid #ffffff40;
+  border-bottom: 1px solid #19282238;
 }
 .brand {
   font-size: 25px;
@@ -141,8 +136,8 @@ h1 em {
   align-items: center;
   gap: 24px;
   border-radius: 40px;
-  background: #faf9f4;
-  color: #121712;
+  background: #19382e;
+  color: white;
   padding: 16px 24px;
   font-weight: 600;
   font-size: 15px;
@@ -158,34 +153,35 @@ h1 em {
 .controls {
   gap: 12px;
   font-size: 13px;
-  color: #ddd;
+  color: inherit;
 }
 .controls b {
   margin-left: 16px;
-  color: white;
+  color: inherit;
 }
 .controls button,
 #expand,
 dialog button {
   border-radius: 50%;
-  border: 1px solid #ffffff88;
+  border: 1px solid #19282266;
   width: 48px;
   height: 48px;
-  color: white;
+  color: #192822;
+  background: #faf9f5de;
   font-size: 24px;
 }
 .controls button:hover,
 #expand:hover {
-  background: #ffffff35;
+  background: white;
 }
 .track {
   width: 112px;
-  background: #ffffff55;
+  background: #19282240;
   height: 2px;
 }
 .track div {
   height: 100%;
-  background: white;
+  background: #192822;
   transition: width 0.4s;
 }
 #expand {
@@ -216,11 +212,7 @@ h2 {
   font-size: 14px;
 }
 #filters [aria-pressed="true"] {
-  background: #faf9f5;
-  color: #101211;
-}
-.light #filters [aria-pressed="true"] {
-  background: #101211;
+  background: #19382e;
   color: white;
 }
 #grid {
@@ -252,8 +244,8 @@ article button + button {
   position: absolute;
   right: 14px;
   top: 14px;
-  color: white;
-  background: #1118;
+  color: #19382e;
+  background: #faf9f5ed;
   border-radius: 50%;
   width: 42px;
   height: 42px;
@@ -276,13 +268,13 @@ p {
   text-decoration: underline;
 }
 dialog {
-  background: #111;
+  background: #faf9f5;
   border: none;
-  color: white;
+  color: #192822;
   padding: 0;
 }
 dialog::backdrop {
-  background: #000e;
+  background: #faf9f5ed;
 }
 dialog img {
   display: block;
@@ -308,7 +300,7 @@ dialog div {
     flex-direction: column;
     gap: 20px;
     top: 100%;
-    background: #151916;
+    background: #faf9f5;
     width: 100%;
     padding: 26px;
     z-index: 2;
@@ -388,6 +380,20 @@ dialog div {
     transition: none !important;
   }
 }
-#start:after {
-  opacity: var(--shade, 1);
+footer {
+  padding: 30px var(--pad);
+  border-top: 1px solid #19282230;
+  text-align: center;
+  letter-spacing: .05em;
+  font-size: 15px;
+}
+footer strong {
+  font: bold 22px Georgia, serif;
+  color: #285844;
+}
+@media (max-width: 850px) {
+  #start:after {
+    background: linear-gradient(#faf9f5fa, #faf9f57a 50%, #faf9f5ed),
+      linear-gradient(90deg, #faf9f5bb, transparent);
+  }
 }

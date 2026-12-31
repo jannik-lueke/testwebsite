@@ -15,10 +15,6 @@ let index = 0,
   filter = "Alle";
 const favorites = new Set();
 try {
-  document.body.classList.toggle(
-    "light",
-    localStorage.getItem("fern-theme") === "light",
-  );
   JSON.parse(localStorage.getItem("fern-liked") || "[]").forEach((i) =>
     favorites.add(i),
   );
@@ -30,25 +26,6 @@ function save(key, value) {
     /* Einstellungen bleiben für diese Sitzung aktiv. */
   }
 }
-function updateTheme() {
-  const light = document.body.classList.contains("light");
-  $("#theme").innerHTML = icon(
-    light
-      ? '<path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/>'
-      : '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>',
-  );
-  $("#theme").ariaLabel = light
-    ? "Dunklen Modus aktivieren"
-    : "Hellen Modus aktivieren";
-  $("#start").style.setProperty("--shade", light ? "0.74" : "1");
-}
-$("#theme").onclick = () => {
-  save(
-    "fern-theme",
-    document.body.classList.toggle("light") ? "light" : "dark",
-  );
-  updateTheme();
-};
 function setMenu(open) {
   $("nav").classList.toggle("open", open);
   $("#menu").setAttribute("aria-expanded", open);
@@ -150,6 +127,5 @@ function render() {
   if (!grid.children.length)
     grid.textContent = "Noch keine Favoriten. Wähle das Herz auf einem Foto.";
 }
-updateTheme();
 show(0);
 render();

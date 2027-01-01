@@ -1,10 +1,14 @@
-# testwebsite
-Testprojekt Codex
+# Gridiron · Road to Legend
 
+Deutschsprachige Football-Karriere für den Browser. Wähle eine von zehn Positionen und eines von zwölf Colleges. Simuliere drei oder vier College-Jahre, durchlaufe den Draft und spiele bis zum Rücktritt. Die Spielhilfe steht unter dem Fragezeichen.
 
-# Fernblick veröffentlichen
+Der Browser speichert eine aktive Karriere und die Rangliste lokal unter gridiron-v1. Der Start einer neuen Karriere ersetzt den aktiven Spielstand. Die Vorschau und die öffentliche Website haben getrennte Speicher.
 
-Entpacke die ZIP-Datei. Öffne site/index.html für eine lokale Ansicht. Du brauchst keine Pakete zu installieren. Die Texte stehen in site/index.html und site/app.js, die Farben und Abstände in site/style.css. Ersetze Fotos unter site/images mit gleichnamigen JPG-Dateien und passe die Beschreibungen in app.js an. Die ursprünglichen Bildquellen stehen in sources.txt.
+Alle 32 Teamnamen dienen der Orientierung. Kürzel und Schilder sind eigene Darstellungen. Die Simulation verwendet vereinfachte Regeln und fiktive Ratings, Verträge und Saisonergebnisse. Keine offizielle NFL-Anwendung.
+
+## Lokal testen
+
+Starte im Projektordner `python3 -m http.server 3000 --directory site` und öffne http://localhost:3000/. Kein Build erforderlich. Das Titelbild ist KI-generiert. Anton wird lokal mit der Lizenz in site/OFL.txt eingebunden.
 
 ## GitHub Pages aktivieren
 

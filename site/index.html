@@ -2,78 +2,42 @@
 <html lang="de">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Fernblick – Landschaftsfotografie</title>
-    <link rel="stylesheet" href="style.css" />
-    <script defer src="app.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Road to Legend · Gridiron</title>
+    <link rel="stylesheet" href="style.css?v=3" />
+    <script defer src="app.js?v=3"></script>
   </head>
   <body>
-    <main>
-      <section id="start">
-        <img id="scene" src="images/0.jpg" alt="Nebel über grünen Berghängen" />
-        <header>
-          <a class="brand" href="#start"
-            ><svg width="44" height="36" viewBox="0 0 44 36" aria-hidden="true">
-              <path
-                d="M2 29 18 5l7 11m-14 13L27 6l15 23H20l8-11 3 5"
-                stroke="currentColor"
-                stroke-width="2.6"
-                fill="none"
-              /></svg
-            >Fernblick</a
-          >
-          <nav>
-            <a href="#start">Start</a><a href="#galerie">Galerie</a
-            ><a href="#info">Über Fernblick</a>
-          </nav>
-          <div class="actions">
-             <button id="saved" aria-label="Favoriten anzeigen"></button
-            ><button id="menu" aria-label="Menü" aria-expanded="false">
-              ☰
-            </button>
-          </div>
-        </header>
-        <div class="intro">
-          <small>LANDSCHAFTSFOTOGRAFIE</small>
-          <h1 aria-live="polite"></h1>
-          <a class="cta" href="#galerie">Galerie entdecken <span>↓</span></a>
-        </div>
-        <div class="controls">
-          <button data-step="-1" aria-label="Vorheriges Bild">←</button
-          ><button data-step="1" aria-label="Nächstes Bild">→</button><b></b>
-          <div class="track"><div></div></div>
-          06
-        </div>
-        <button id="expand" aria-label="Bild vergrößern"></button>
-      </section>
-      <section id="galerie">
-        <div class="row">
-          <h2>Galerie</h2>
-          <div id="filters"></div>
-        </div>
-        <div id="grid"></div>
-      </section>
-      <section id="info">
-        <h2>Über Fernblick</h2>
-        <p>
-          Fernblick ist eine digitale Sammlung für Landschaftsfotografie. Sechs
-          Aufnahmen zeigen, wie Licht einen Ort verändert – vom ersten
-          Sonnenstrahl im Nebel bis zum klaren Sternenhimmel. Mit dem Herz
-          speicherst du deine Lieblingsbilder in diesem Browser.
-        </p>
-        <a href="#start">Zurück nach oben ↑</a> ·
-        <a href="https://unsplash.com/license">Bildlizenz bei Unsplash</a>
-      </section>
-    </main>
-    <footer>eine <strong>JL</strong> Produktion</footer>
-    <dialog aria-label="Bildansicht">
-      <img alt="" />
-      <div>
-        <button data-step="-1" aria-label="Zurück">←</button><strong></strong
-        ><button data-step="1" aria-label="Weiter">→</button
-        ><button id="like" aria-label="Favorit"></button
-        ><button id="close" aria-label="Schließen">×</button>
-      </div>
+    <header>
+      <button class="brand" data-action="home">
+        <svg width="48" height="38" viewBox="0 0 52 38" aria-hidden="true">
+          <path fill="currentColor" d="M1 34Q8 2 50 3Q44 35 1 34" />
+          <path
+            stroke="#090a0d"
+            stroke-width="3"
+            d="M10 15l12 20M31 2l12 20M16 24l19-11m-16 5 4 7m1-10 4 7m1-10 4 7"
+          /></svg
+        >GRIDIRON
+      </button>
+      <nav>
+        <button data-action="home">Karriere</button
+        ><button data-action="teams">NFL-Teams</button
+        ><button data-action="hall">Hall of Fame</button>
+      </nav>
+      <button class="help" data-action="help" aria-label="Spielanleitung">
+        ?
+      </button>
+    </header>
+    <main></main>
+    <footer>
+      eine <b>JL</b> Produktion
+      <span>Unabhängige Fan-Simulation · Keine Verbindung zur NFL</span>
+    </footer>
+    <dialog>
+      <button class="close" data-action="close" aria-label="Schließen">
+        ×
+      </button>
+      <section></section>
     </dialog>
   </body>
 </html>
